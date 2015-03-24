@@ -56,3 +56,4 @@ one more thing is these all methods are chainable and set one after the other ju
        return $qrcoder->setFormat('png')->setSize('10')->setColor('#ff000')->generate("Im now png image with size 10 and fore color is Red");
     });
 
+>one thing you must remember is call the `generate` method after all your desired config's are set.
