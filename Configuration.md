@@ -1,7 +1,7 @@
 `pavankumar\qrcoder` has many config options like size, frame margin, forecolor and background color of qrcode, output format, error correction level etc...
 
 ## Changing the pixel size
-you can change the size of qrcode just by call `setSize` method on the qrcoder, below is the example
+By default the pixel size is 8, you can change the size of qrcode just by call `setSize` method on the qrcoder, below is the example
 
     use PavanKumar\QrCoder\QrCoder;
     Route:get('changesize',function(QrCoder $qrcoder){
