@@ -49,3 +49,10 @@ it by calling `setFormat` method below..
        return $qrcoder->setFormat('png')->generate("Im now png image");
     });
 
+one more thing is these all methods are chainable and set one after the other just as below
+
+    use PavanKumar\QrCoder\QrCoder;
+    Route:get('changebackcolor',function(QrCoder $qrcoder){
+       return $qrcoder->setFormat('png')->setSize('10')->setColor('#ff000')->generate("Im now png image with size 10 and fore color is Red");
+    });
+
